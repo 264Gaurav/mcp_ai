@@ -1,4 +1,4 @@
-# MCP Weather Server Project
+# MCP Server Creation and MCP client connection (Agent-Claude,cursor or, custom server calling and integration with local LLMs).
 
 This project demonstrates how to create and connect an MCP (Model Context Protocol) weather server using FastMCP.
 
