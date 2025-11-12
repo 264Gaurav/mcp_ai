@@ -2,6 +2,8 @@
 
 This project demonstrates how to create and connect an MCP (Model Context Protocol) weather server using FastMCP.
 
+> 📖 **Want to learn more about MCP?** Check out our [Comprehensive MCP Guide](Readme_MCP.md) for detailed explanations, concepts, and best practices.
+
 ## Prerequisites
 
 - Python 3.13+
